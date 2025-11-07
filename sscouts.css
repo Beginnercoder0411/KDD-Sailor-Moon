@@ -1,0 +1,2384 @@
+@font-face {
+  font-family: font1; /* set name */
+  src: url(/Shardee.ttf); /* url of the font */
+  font-weight: 500;
+}
+@font-face {
+  font-family: font2; /* set name */
+  src: url(/WishMF.ttf); /* url of the font */
+  font-weight: 500;
+}
+* {
+  box-sizing: border-box;
+  position: relative;
+  letter-spacing: 2px;
+}
+
+body {
+  font-family: font2;
+  background-color: #3C4142;
+  color: #fff;
+  margin: 0;
+  padding: 0;
+  font-weight: 300;
+  font-size: 1.125rem;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+video {
+  width: 100%;
+  height: auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: font1;
+  font-weight: 400;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2rem;
+  margin: 0;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+}
+
+h4 {
+  font-size: 3rem;
+  letter-spacing: 5px;
+}
+
+strong {
+  font-weight: 700;
+  font-family: font1;
+}
+
+/*Logo subtitle*/
+.subtitle {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 10px;
+  letter-spacing: 2px;
+}
+
+.site-title h1 {
+  background: linear-gradient(white, pink, gold);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-top: 10px;
+  font-size: 3.5em;
+  font-weight: 900;
+  letter-spacing: 5px;
+}
+
+.container {
+  width: 95%;
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+.container-flex {
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+header {
+  background-color: #C21E56;
+  padding: 2em 0;
+  margin-bottom: 6em;
+  text-align: center;
+  width: 100vw;
+}
+
+footer {
+  background-color: #C21E56;
+  text-align: center;
+  padding: 2em 0;
+  margin-top: 1300px;
+  color: #F5F5DC;
+  max-height: 250px;
+  font-size: 0.7em;
+  width: 100vw;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+@media (min-width: 675px) {
+  .container-flex {
+    flex-direction: row;
+  }
+  main {
+    width: 90%;
+  }
+}
+nav ul {
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  list-style: none;
+  left: 6%;
+}
+
+nav li {
+  margin-left: 2em;
+  margin-top: 25px;
+  top: 30px;
+}
+
+nav a {
+  font-weight: 700;
+  padding: 0.25em;
+  text-decoration: none;
+  color: #F5F5DC;
+  font-size: 20px;
+  font-weight: 500;
+  top: 5px;
+  margin-left: 10px;
+  right: 5%;
+}
+
+nav a:hover,
+nav a:focus {
+  opacity: 0.8;
+}
+
+@media (max-width: 675px) {
+  nav ul {
+    flex-direction: column;
+  }
+  nav li {
+    margin: 0.5em 0;
+  }
+  nav a {
+    bottom: 50px;
+  }
+  .header-nav {
+    bottom: 50px;
+    left: 1%;
+  }
+}
+.header-ul {
+  display: flex;
+  width: calc(80% - 2rem);
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+  transform: translateX(11%) translateY(30%);
+}
+
+.header-li {
+  padding: 0;
+}
+
+img {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.scouts {
+  margin-top: 100px;
+  left: 4%;
+  transition: all 4s ease;
+}
+
+.scouts-list {
+  display: flex;
+  flex-wrap: wrap;
+  width: calc(80% - 2rem);
+  padding: 0;
+  margin: 0;
+  list-style-type: none;
+  transform: translateX(11%) translateY(30%);
+}
+
+.gif {
+  display: flex;
+  float: right;
+  height: 170px;
+  width: 510px;
+  transform: translateY(60%) translateX(-15%);
+}
+
+.gif2 {
+  display: flex;
+  float: left;
+  height: 200px;
+  width: 250px;
+}
+
+.gif3 h1 {
+  text-align: center;
+}
+
+.gif3 {
+  margin-top: 350px;
+  height: 250%;
+  width: 300px;
+  left: 30%;
+}
+
+#video-game-gif {
+  scale: 0.9;
+  top: 50px;
+}
+
+.mgif {
+  float: left;
+  height: 50px;
+  width: 150px;
+  padding: 1.5rem;
+  transform: translateY(-310%);
+}
+
+.jgif {
+  float: right;
+  height: 70px;
+  width: 220px;
+  transform: translateY(-200%);
+}
+
+.mogif {
+  float: left;
+  height: 80px;
+  width: 240px;
+  transform: translateY(-200%);
+}
+
+.sagif {
+  float: left;
+  height: 100px;
+  width: 600px;
+  transform: translateY(-300%);
+}
+
+.urgif {
+  float: left;
+  height: 100px;
+  width: 600px;
+  transform: translateY(-330%);
+}
+
+.vgif {
+  float: right;
+  height: 100px;
+  width: 270px;
+  transform: translateY(-80%);
+}
+
+.negif {
+  float: left;
+  height: 70px;
+  width: 200px;
+  transform: translateY(-290%);
+}
+
+#pl {
+  scale: 0.8;
+  bottom: 100px;
+  right: 20%;
+}
+
+.intro-section {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  top: 350px;
+  margin-bottom: -100px;
+  left: 8%;
+}
+
+.intro-section p {
+  font-size: 0.8em;
+  line-height: 35px;
+}
+
+.plot-section {
+  top: 350px;
+  left: 4%;
+}
+
+.plot-section h3 {
+  top: 300px;
+  font-size: 2em;
+  text-align: center;
+  margin-bottom: -150px;
+}
+
+.plot-section p {
+  top: 200px;
+  font-size: 0.8em;
+  line-height: 35px;
+}
+
+.plot-section-main {
+  left: 1%;
+}
+
+.media-section {
+  top: 600px;
+}
+
+.media-section h2 {
+  top: 300px;
+}
+
+.media-section strong {
+  display: block;
+  text-align: center;
+  margin: 0 auto;
+  margin-top: 150px;
+  font-size: 1.5em;
+  line-height: 100px;
+}
+
+.table-container {
+  top: 350px;
+  margin-bottom: 450px;
+}
+
+.table-container h4 {
+  text-align: center;
+  font-size: 2em;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgb(255, 97, 123);
+  top: 50px;
+  left: 2%;
+}
+
+table h4 {
+  text-align: center;
+}
+
+th {
+  text-align: center;
+  background: linear-gradient(rgb(255, 97, 123), #fff);
+}
+
+table,
+th,
+td {
+  border: 2px solid #000;
+}
+
+caption,
+th,
+td {
+  padding: 10px;
+}
+
+td {
+  color: white;
+  height: 100px;
+  font-size: 0.8em;
+  text-align: center;
+  line-height: 20px;
+}
+
+.sailor-moon {
+  left: 11%;
+  top: 200px;
+  background: url(/starsnew2.gif);
+}
+
+.subtitle-moon {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 1%;
+  letter-spacing: 2px;
+  background: linear-gradient(pink, white, darkmagenta);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.moon-link {
+  text-decoration: none;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+}
+
+.moon {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+}
+
+.sailor-moon-main {
+  top: 600px;
+  left: 10%;
+  font-weight: 300;
+  color: pink;
+  text-shadow: 1px 1px 0 white;
+}
+
+.moon-name {
+  display: flex;
+  justify-self: center;
+  text-align: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: pink;
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+  left: 1%;
+  margin-bottom: 30px;
+}
+
+.moon-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#moon-gif {
+  height: 250px;
+  width: 300px;
+  left: 32%;
+  margin-bottom: 200px;
+  top: 50px;
+}
+
+.moon-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 200px;
+  line-height: 35px;
+  font-weight: 300;
+  color: pink;
+  text-shadow: 1px 1px 0 white;
+}
+
+.moon-fun-facts h4 {
+  text-align: center;
+  top: 500px;
+  font-size: 2.5em;
+  left: 13%;
+  margin-top: 300px;
+}
+
+.moon-video {
+  top: 50px;
+}
+
+.moon-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  top: 400px;
+  left: 3%;
+}
+
+.sailor-moon-body {
+  font-size: 1.2em;
+  line-height: 35px;
+}
+
+.sailor-moon-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 200px;
+  margin-bottom: 50px;
+  top: 10px;
+}
+
+.moon-li {
+  list-style-image: url(/moonskick.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.moon-li-two {
+  list-style-image: url(/moonpose2.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.moon-li-three {
+  list-style-image: url(/moonwind3.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.moon-li-four {
+  list-style-image: url(/moonspin.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.moon-li-five {
+  list-style-image: url(/moonhappy3.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mars {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+  left: 10%;
+  top: 200px;
+}
+
+.subtitle-mars {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(red, crimson, white);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sailor-mars {
+  top: 200px;
+  background: url(/firewall.webp);
+}
+
+.sailor-mars a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.rei {
+  text-align: none;
+}
+
+.sailor-mars-main {
+  top: 250px;
+  font-weight: 300;
+  color: red;
+  text-shadow: 1px 1px 0 white;
+}
+
+.mars-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: red;
+  top: 30px;
+  text-shadow: 1px 1px 0 white;
+}
+
+.mars-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#mars-gif {
+  height: 50px;
+  width: 50px;
+  top: 15px;
+}
+
+.mars-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 700px;
+  line-height: 35px;
+  font-weight: 300;
+  color: red;
+  text-shadow: 1px 1px 0 white;
+}
+
+.mars-fun-facts h4 {
+  text-align: center;
+  top: 700px;
+}
+
+.mars-video {
+  top: 50px;
+}
+
+.mars-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  bottom: 100px;
+}
+
+.sailor-mars-body {
+  font-size: 1.2em;
+  line-height: 35px;
+  top: 300px;
+}
+
+.sailor-mars-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.mars-ul {
+  right: 0.5%;
+}
+
+.mars-li {
+  list-style-image: url(/marslaugh.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mars-li-two {
+  list-style-image: url(/marspose.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mars-li-three {
+  list-style-image: url(/marskick.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mars-li-four {
+  list-style-image: url(/marsangry.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mars-li-five {
+  list-style-image: url(/marsattack.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mars-li-six {
+  list-style-image: url(/marsstance.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mars-li-seven {
+  list-style-image: url(/marsattack2.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mars-li-eight {
+  list-style-image: url(/dancing_mars.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mars-li-nine {
+  list-style-image: url(/marsface.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mercury {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+  left: 3%;
+  top: 50px;
+}
+
+.sailor-mercury {
+  top: 200px;
+  left: 6%;
+  background: url(/bubbles.gif);
+}
+
+.subtitle-mercury {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(rgb(0, 0, 236), white, darkblue);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sailor-mercury a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.ami {
+  text-align: none;
+}
+
+.sailor-mercury-main {
+  top: 500px;
+  font-weight: 300;
+  color: rgb(0, 0, 236);
+  text-shadow: 1px 1px 0 white;
+  left: 2%;
+}
+
+.mercury-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: rgb(0, 0, 236);
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+}
+
+.mercury-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#mercury-gif {
+  height: 100px;
+  width: 50px;
+}
+
+.mercury-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 500px;
+  line-height: 35px;
+  font-weight: 300;
+  color: rgb(0, 0, 236);
+  text-shadow: 1px 1px 0 white;
+}
+
+.mercury-fun-facts h4 {
+  text-align: center;
+  top: 100px;
+  left: 10%;
+  margin-top: 250px;
+}
+
+.mercury-video {
+  top: 50px;
+}
+
+.mercury-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+}
+
+.sailor-mercury-body {
+  font-size: 1.2em;
+  line-height: 35px;
+  left: 5%;
+}
+
+.sailor-mercury-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 300px;
+}
+
+.mercury-li {
+  list-style-image: url(/mercuryresized.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mercury-li-two {
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mercury-li-three {
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mercury-li-four {
+  padding-left: 40px;
+  left: 10%;
+}
+
+.jupiter {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+  left: 2%;
+}
+
+.subtitle-jupiter {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(rgb(28, 121, 0), white, darkgreen);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sailor-jupiter {
+  top: 200px;
+  background: url(/lightning.gif);
+  left: 5%;
+}
+
+.sailor-jupiter a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.makoto {
+  text-align: none;
+}
+
+#makoto {
+  height: 200px;
+  width: 120px;
+  left: 40%;
+  bottom: 30px;
+}
+
+.sailor-jupiter-main {
+  top: 550px;
+  font-weight: 300;
+  color: rgb(28, 121, 0);
+  text-shadow: 1px 1px 0 white;
+  left: 7%;
+}
+
+.jupiter-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: rgb(28, 121, 0);
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+  left: 5%;
+  margin-bottom: 10px;
+}
+
+.jupiter-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#jupiter-gif {
+  height: 100px;
+  width: 50px;
+  top: 15px;
+}
+
+.jupiter-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 400px;
+  line-height: 35px;
+  font-weight: 300;
+  color: rgb(28, 121, 0);
+  text-shadow: 1px 1px 0 white;
+}
+
+.jupiter-fun-facts h4 {
+  text-align: center;
+  top: 350px;
+  left: 10%;
+}
+
+.jupiter-video {
+  left: 3%;
+  top: 50px;
+}
+
+.jupiter-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  top: 250px;
+  left: 1%;
+}
+
+.sailor-jupiter-body {
+  font-size: 1.2em;
+  line-height: 35px;
+}
+
+.sailor-jupiter-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 300px;
+}
+
+.jupiter-li {
+  list-style-image: url(/jupitergif1.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.jupiter-li-two {
+  list-style-image: url(/jupitergif2.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.jupiter-li-three {
+  list-style-image: url(/jupitergif3.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.jupiter-li-four {
+  list-style-image: url(/jupitergif4.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.jupiter-li-five {
+  list-style-image: url(/jupitergif6.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.venus {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+  left: 10%;
+}
+
+.subtitle-venus {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(orange, white, darkorange);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sailor-venus {
+  top: 150px;
+  background: url(/stars.gif);
+  z-index: -1;
+  left: 2%;
+}
+
+.sailor-venus a {
+  text-decoration: none;
+  color: #fff;
+}
+
+.minako {
+  text-align: none;
+}
+
+#minako {
+  height: 200px;
+  width: 120px;
+  left: 40%;
+  bottom: 30px;
+}
+
+.sailor-venus-main {
+  top: 600px;
+  font-weight: 300;
+  color: orange;
+  text-shadow: 1px 1px 0 white;
+  right: 1%;
+}
+
+.venus-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: orange;
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+}
+
+.venus-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#venus-gif {
+  height: 100px;
+  width: 50px;
+  top: 15px;
+}
+
+.venus-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 600px;
+  line-height: 35px;
+  font-weight: 300;
+  color: orange;
+  text-shadow: 1px 1px 0 white;
+}
+
+.venus-fun-facts h4 {
+  text-align: center;
+  top: 450px;
+  left: 5%;
+}
+
+.venus-video {
+  top: 50px;
+}
+
+.venus-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  top: 400px;
+  right: 3%;
+}
+
+.sailor-venus-body {
+  font-size: 1.2em;
+  line-height: 35px;
+}
+
+.sailor-venus-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 300px;
+}
+
+.venus-li {
+  list-style-image: url(/venusrun.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.venus-li-two {
+  list-style-image: url(/venuslove.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.venus-li-three {
+  list-style-image: url(/venuskick.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.venus-li-four {
+  list-style-image: url(/venusgifchain.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.venus-li-five {
+  list-style-image: url(/venusgif4.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.uranus {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+  left: 8%;
+}
+
+.subtitle-uranus {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(darkblue, white, yellow);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sailor-uranus {
+  top: 200px;
+  background: url(/rocks.gif);
+  background-size: cover;
+}
+
+.uranus-link {
+  text-decoration: none;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+}
+
+.uranus {
+  text-align: none;
+}
+
+.sailor-uranus-main {
+  top: 600px;
+  font-weight: 300;
+  color: darkblue;
+  text-shadow: 1px 1px 0 white;
+  left: 1%;
+}
+
+.uranus-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: darkblue;
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+  left: 3%;
+  margin-bottom: 50px;
+}
+
+.uranus-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#haruka {
+  height: 250px;
+  width: 300px;
+  left: 32%;
+  margin-bottom: 100px;
+  top: 50px;
+}
+
+.uranus-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 200px;
+  line-height: 35px;
+  font-weight: 300;
+  color: darkblue;
+  text-shadow: 1px 1px 0 white;
+}
+
+.uranus-fun-facts h4 {
+  text-align: center;
+  left: 5%;
+  top: 60px;
+  margin-top: 150px;
+}
+
+.uranus-video {
+  left: 3%;
+  top: 50px;
+}
+
+.uranus-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  bottom: 10px;
+  right: 5%;
+}
+
+.sailor-uranus-body {
+  font-size: 1.2em;
+  line-height: 35px;
+}
+
+.sailor-uranus-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 200px;
+  margin-bottom: 50px;
+  top: 10px;
+}
+
+.uranus-li {
+  list-style-image: url(/uranussword.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.neptune {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+  left: 11%;
+}
+
+.subtitle-neptune {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(royalblue, white, aqua);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sailor-neptune {
+  top: 200px;
+  background: url(/water.gif);
+}
+
+.neptune-link {
+  text-decoration: none;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+}
+
+.neptune {
+  text-align: none;
+}
+
+.sailor-neptune-main {
+  top: 600px;
+  right: 1%;
+  font-weight: 300;
+  color: aqua;
+  text-shadow: 1px 1px 0 white;
+}
+
+.neptune-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: aqua;
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+  left: 1%;
+  margin-bottom: 30px;
+}
+
+.neptune-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#michiru {
+  height: 250px;
+  width: 300px;
+  left: 32%;
+  margin-bottom: 100px;
+  top: 50px;
+}
+
+.neptune-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 200px;
+  line-height: 35px;
+  font-weight: 300;
+  color: aqua;
+  text-shadow: 1px 1px 0 white;
+}
+
+.neptune-fun-facts h4 {
+  text-align: center;
+  top: 100px;
+  left: 10%;
+}
+
+.neptune-video {
+  top: 50px;
+}
+
+.neptune-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  right: 2.5%;
+}
+
+.sailor-neptune-body {
+  font-size: 1.2em;
+  line-height: 35px;
+}
+
+.sailor-neptune-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 200px;
+  margin-bottom: 50px;
+  top: 10px;
+}
+
+.neptune-li {
+  list-style-image: url(/neptunestance.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.neptune-li-two {
+  list-style-image: url(/neptuneupper3.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.neptune-li-three {
+  list-style-image: url(/Neptuneplaying2.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.neptune-li-four {
+  list-style-image: url(/neptunemirror3.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.neptune-li-five {
+  list-style-image: url(/neptunemirror3.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.pluto {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+  left: 11%;
+}
+
+.subtitle-pluto {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(magenta, white, purple);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sailor-pluto {
+  top: 200px;
+  background: url(/purplestar.gif);
+}
+
+.pluto-link {
+  text-decoration: none;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+}
+
+#pluto-gif {
+  height: 250px;
+  width: 350px;
+  left: 30%;
+  margin-bottom: 100px;
+  top: 50px;
+}
+
+.pluto {
+  text-align: none;
+}
+
+.sailor-pluto-main {
+  top: 600px;
+  right: 1%;
+  font-weight: 300;
+  color: magenta;
+  text-shadow: 1px 1px 0 white;
+}
+
+.pluto-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: magenta;
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+  left: 1%;
+  margin-bottom: 30px;
+}
+
+.pluto-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#setsuna {
+  height: 250px;
+  width: 300px;
+  left: 32%;
+  margin-bottom: 100px;
+  top: 50px;
+}
+
+.pluto-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 200px;
+  line-height: 35px;
+  font-weight: 300;
+  color: magenta;
+  text-shadow: 1px 1px 0 white;
+}
+
+.pluto-fun-facts h4 {
+  text-align: center;
+  top: 100px;
+  left: 10%;
+}
+
+.pluto-video {
+  top: 50px;
+}
+
+.pluto-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  right: 3%;
+}
+
+.sailor-pluto-body {
+  font-size: 1.2em;
+  line-height: 35px;
+  top: 100px;
+}
+
+.sailor-pluto-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 200px;
+  margin-bottom: 50px;
+  top: 10px;
+}
+
+.pluto-li {
+  list-style-image: url(/plutoattack2.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.pluto-li-two {
+  list-style-image: url(/plutopose.gif);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.pluto-li-three {
+  list-style-image: url(/pluto.GIF);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.pluto-li-four {
+  list-style-image: url(/neptunemirror3.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.pluto-li-five {
+  list-style-image: url(/neptunemirror3.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.mini {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+  left: 11%;
+}
+
+.subtitle-mini {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(pink, lightpink, darksalmon);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sailor-mini {
+  top: 200px;
+  background: url(/heart2.gif);
+}
+
+.mini-link {
+  text-decoration: none;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+}
+
+.mini {
+  text-align: none;
+}
+
+.sailor-mini-main {
+  top: 600px;
+  font-weight: 300;
+  color: lightpink;
+  text-shadow: 1px 1px 0 white;
+}
+
+.chibi-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: lightpink;
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+  left: 1%;
+  margin-bottom: 30px;
+}
+
+.mini-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#chibiusa {
+  height: 250px;
+  width: 300px;
+  left: 30%;
+  margin-bottom: 100px;
+  top: 50px;
+}
+
+.mini-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 200px;
+  line-height: 35px;
+  font-weight: 300;
+  color: lightpink;
+  text-shadow: 1px 1px 0 white;
+}
+
+.mini-fun-facts h4 {
+  text-align: center;
+  top: 100px;
+  left: 10%;
+}
+
+.mini-video {
+  left: 10%;
+  top: 50px;
+}
+
+.mini-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+}
+
+.sailor-mini-body {
+  font-size: 1.2em;
+  line-height: 35px;
+  right: 2%;
+}
+
+.sailor-mini-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 200px;
+  margin-bottom: 50px;
+  top: 10px;
+}
+
+.mini-li {
+  list-style-image: url(/chibiusa.webp);
+  padding-left: 40px;
+  left: 10%;
+}
+
+.saturn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  width: 95%;
+  left: 11%;
+}
+
+.subtitle-saturn {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(darkmagenta, #fff, darkmagenta);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.sailor-saturn {
+  top: 200px;
+  background: url(/galaxy2.gif);
+}
+
+.saturn-link {
+  text-decoration: none;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+}
+
+.saturn {
+  text-align: none;
+}
+
+.sailor-saturn-main {
+  top: 600px;
+  right: 2%;
+  font-weight: 300;
+  color: darkmagenta;
+  text-shadow: 1px 1px 0 white;
+}
+
+.saturn-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: darkmagenta;
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+  left: 1%;
+  margin-bottom: 30px;
+}
+
+.saturn-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#hotaru {
+  height: 250px;
+  width: 300px;
+  left: 32%;
+  margin-bottom: 100px;
+  top: 50px;
+}
+
+#saturn-gif {
+  height: 250px;
+  width: 350px;
+  left: 30%;
+  margin-bottom: 100px;
+  top: 50px;
+}
+
+.saturn-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 100px;
+  line-height: 35px;
+  font-weight: 300;
+  color: darkmagenta;
+  text-shadow: 1px 1px 0 white;
+}
+
+.saturn-fun-facts h4 {
+  text-align: center;
+  top: 100px;
+}
+
+.saturn-video {
+  left: 1%;
+  top: 50px;
+}
+
+.saturn-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 150px;
+  right: 3%;
+}
+
+.sailor-saturn-body {
+  font-size: 1.2em;
+  line-height: 35px;
+}
+
+.sailor-saturn-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 200px;
+  margin-bottom: 50px;
+  top: 10px;
+}
+
+.saturn-li {
+  list-style-image: url(/Sn27.webp);
+  padding-right: 40px;
+  left: 23%;
+}
+
+.tux {
+  top: 200px;
+  background: url(/roses.gif);
+  left: 11%;
+}
+
+.subtitle-tux {
+  font-weight: 700;
+  color: #FAF9F6;
+  font-size: 2rem;
+  margin: 0;
+  top: 5px;
+  left: 2%;
+  letter-spacing: 2px;
+  background: linear-gradient(#000, #fff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.tux {
+  text-align: none;
+}
+
+.tux-main {
+  top: 600px;
+  left: 5%;
+  font-weight: 300;
+  color: #000;
+  text-shadow: 1px 1px 0 white;
+}
+
+.tux-main strong {
+  display: block;
+  text-align: center;
+  margin-top: 200px;
+  margin-bottom: 50px;
+  top: 10px;
+}
+
+.tux-name {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: #000;
+  text-shadow: 1px 1px 0 white;
+  top: 30px;
+  left: 1%;
+  margin-bottom: 30px;
+}
+
+.tux-name span {
+  font-size: 80px;
+  letter-spacing: 5px;
+}
+
+#mamoru {
+  height: 250px;
+  width: 300px;
+  left: 30%;
+  margin-bottom: 100px;
+  top: 50px;
+}
+
+.tux-fun-facts {
+  font-size: 1.2em;
+  width: 95%;
+  top: 100px;
+  line-height: 35px;
+  font-weight: 300;
+  color: #000;
+  text-shadow: 1px 1px 0 white;
+}
+
+.tux-fun-facts h4 {
+  text-align: center;
+  top: 100px;
+}
+
+.tux-ul {
+  display: flex;
+  flex-direction: column;
+  gap: 50px;
+  top: 150px;
+  left: 5%;
+}
+
+.tux-li {
+  list-style: none;
+}
+
+.tux-body {
+  font-size: 1.2em;
+  line-height: 35px;
+}
+
+.tux-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 250px;
+  margin-bottom: 50px;
+}
+
+.villians-container {
+  left: 8%;
+}
+
+.villain-group {
+  display: flex;
+  justify-self: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: darkmagenta;
+  text-shadow: 1px 1px 0 white;
+}
+
+.villain-group-main {
+  font-weight: 300;
+  color: #fff;
+  text-shadow: 1px 1px darkcyan;
+  top: 200px;
+}
+
+.villain-group-body {
+  font-size: 1.2em;
+  line-height: 35px;
+}
+
+.villain-group-body strong {
+  display: block;
+  text-align: center;
+  margin-top: 200px;
+  margin-bottom: 50px;
+  top: 10px;
+}
+
+.villians-bmc {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+  margin-bottom: 700px;
+  color: #fff;
+  text-shadow: 1px 1px darkcyan;
+  top: 80px;
+  right: 4%;
+}
+
+.dark-kingdom h1 {
+  text-align: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: crimson;
+  text-shadow: 1px 1px 0 white;
+  top: 50px;
+}
+
+.dark-kingdom img {
+  scale: 0.8;
+  top: 100px;
+}
+
+.black-moon h1 {
+  text-align: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: darkred;
+  text-shadow: 1px 1px 0 white;
+}
+
+.black-moon img {
+  scale: 0.8;
+  height: 500px;
+}
+
+.black-moon {
+  top: 500px;
+}
+
+.black-moon .villain-group-body {
+  bottom: 150px;
+}
+
+.death-busters h1 {
+  text-align: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: darkgoldenrod;
+  text-shadow: 1px 1px 0 white;
+}
+
+.dead-moon {
+  top: 30px;
+}
+
+.dead-moon img {
+  scale: 0.8;
+}
+
+.dead-moon h1 {
+  text-align: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: #000;
+  text-shadow: 1px 1px 0 white;
+}
+
+.shadow-glactica h1 {
+  text-align: center;
+  letter-spacing: 10px;
+  font-size: 80px;
+  font-weight: 300;
+  color: darkslateblue;
+  text-shadow: 1px 1px 0 white;
+}
+
+.shadow-galactica h4,
+.death-busters h4,
+.black-moon h4,
+.dead-moon h4 {
+  text-align: center;
+  font-size: 2.5em;
+  right: 2%;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+  letter-spacing: 5px;
+}
+
+@media (min-width: 675px) {
+  .container-flex {
+    flex-direction: row;
+  }
+  nav-ul {
+    display: flex;
+    flex-direction: column;
+  }
+  nav li {
+    margin: 0.5em 0;
+  }
+}
+@media (max-width: 599px) {
+  .scouts-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto;
+    scale: 0.8;
+    left: 2%;
+    bottom: 600px;
+    margin-bottom: -500px;
+  }
+  .sailor-moon,
+  .sailor-mars,
+  .sailor-mercury,
+  .sailor-jupiter,
+  .sailor-venus,
+  .sailor-uranus,
+  .sailor-saturn,
+  .sailor-pluto,
+  .sailor-neptune,
+  .sailor-mini,
+  .tux {
+    background: none;
+  }
+  .sailor-moon h1,
+  .sailor-mars h1,
+  .sailor-mercury h1,
+  .sailor-jupiter h1,
+  .sailor-venus h1,
+  .sailor-uranus h1,
+  .sailor-saturn h1,
+  .sailor-pluto h1,
+  .sailor-neptune h1,
+  .sailor-mini h1,
+  .tux h1 {
+    transform: translateX(-10%);
+  }
+  .sailor-moon-body,
+  .sailor-mars-body,
+  .sailor-mercury-body,
+  .sailor-jupiter-body,
+  .sailor-venus-body,
+  .sailor-uranus-body,
+  .sailor-saturn-body,
+  .sailor-pluto-body,
+  .sailor-neptune-body,
+  .sailor-mini-body,
+  .tux-body {
+    right: 2%;
+    max-width: 90%;
+  }
+  video {
+    transform: translateX(-7%);
+  }
+}
+/* General small-screen styles */
+@media (min-width: 600px) and (max-width: 674px) {
+  h1 {
+    font-size: 2rem;
+  }
+  video {
+    transform: translateX(-5%);
+  }
+  .scouts-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    bottom: 200px;
+    margin-bottom: -150px;
+  }
+  table {
+    width: 70%;
+  }
+  main p {
+    max-width: 80%;
+    left: 10%;
+  }
+  #video-game-gif {
+    left: 0;
+    scale: 0.7;
+    transform: translateX(-30%);
+    margin-bottom: -100px;
+  }
+  .video-games h1 {
+    transform: translateX(-20%);
+  }
+  main h3 {
+    right: 6%;
+    margin-bottom: -300px;
+  }
+  video {
+    right: 2%;
+  }
+}
+/* Tablet range adjustments */
+@media (min-width: 675px) and (max-width: 749px) {
+  video {
+    right: 10%;
+  }
+  #moon-gif {
+    height: 150px;
+    width: 250px;
+    left: 17%;
+  }
+  .moon-ul li {
+    list-style-image: none;
+    top: 50px;
+  }
+  .moon-fun-facts h4 {
+    transform: translateY(-150%);
+    margin-bottom: 50px;
+    left: 30px;
+  }
+  #mars-gif {
+    height: 150px;
+    width: 250px;
+    left: 17%;
+  }
+  .mars-ul li {
+    list-style-image: none;
+    top: 50px;
+  }
+  .mars-fun-facts h4 {
+    transform: translateY(-150%);
+    margin-bottom: 50px;
+    left: 30px;
+  }
+  #mercury-gif {
+    display: none;
+  }
+  .mercury-ul li {
+    list-style-image: none;
+    top: 50px;
+  }
+  .mercury-fun-facts h4 {
+    transform: translateY(-180%);
+    margin-bottom: 150px;
+    left: 18px;
+  }
+  .jupiter-ul li {
+    list-style-image: none;
+    top: 50px;
+  }
+  .jupiter-fun-facts h4 {
+    transform: translateY(-180%);
+    margin-bottom: 150px;
+    left: 18px;
+  }
+  .venus-ul li {
+    list-style-image: none;
+    top: 50px;
+  }
+  .venus-fun-facts h4 {
+    transform: translateY(-150%);
+    margin-bottom: 50px;
+    left: 30px;
+  }
+  #uranus-gif {
+    display: none;
+  }
+  .uranus-ul li {
+    list-style-image: none;
+    top: 50px;
+    left: 2%;
+  }
+  .uranus-fun-facts h4 {
+    transform: translateY(-400%);
+    left: 18px;
+  }
+  #michiru {
+    display: none;
+  }
+  .neptune-ul li {
+    list-style-image: none;
+    bottom: 200px;
+    left: 2%;
+  }
+  .neptune-fun-facts h4 {
+    top: 200px;
+  }
+  .mini-ul li {
+    list-style-image: none;
+    top: 150px;
+    left: 3%;
+  }
+  .mini-fun-facts h4 {
+    transform: translateY(-180%);
+    margin-bottom: 150px;
+    left: 18px;
+  }
+  .saturn-ul li {
+    list-style-image: none;
+    top: 50px;
+    left: 15%;
+    padding-left: 0;
+  }
+  .saturn-fun-facts h4 {
+    transform: translateY(-650%);
+    margin-bottom: 50px;
+    left: 30px;
+  }
+  .scouts-list {
+    display: grid;
+    grid-template-columns: 200px 200px 200px 200px;
+    grid-template-rows: auto;
+    scale: 0.6;
+    right: 5%;
+    bottom: 250px;
+    margin-bottom: -400px;
+  }
+  main {
+    left: 7%;
+  }
+  .table-container {
+    right: 8%;
+  }
+  #pl {
+    left: 5%;
+  }
+}
+/* Medium-large screens */
+@media (min-width: 750px) and (max-width: 1023px) {
+  p {
+    left: 5%;
+    width: 90%;
+  }
+  .scouts-list {
+    display: grid;
+    grid-template-columns: 200px 200px 200px 200px 200px;
+    grid-template-rows: auto;
+    scale: 0.6;
+    right: 10%;
+    bottom: 350px;
+    margin-bottom: -400px;
+  }
+  #pl {
+    left: 5%;
+  }
+}
+/* Mobile-friendly table adjustments */
+@media (max-width: 650px) {
+  /* table */
+  .table-container {
+    top: 350px;
+    margin-bottom: 450px;
+    max-width: 90%;
+  }
+  .table-container h4 {
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: -100px;
+    left: 7%;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    top: 50px;
+    left: 5.5%;
+    background-color: transparent;
+  }
+  th {
+    text-align: center;
+    background: linear-gradient(rgb(255, 97, 123), #fff);
+  }
+  table,
+  th,
+  td {
+    border: 1px solid #fff;
+    font-size: 1.1em;
+  }
+  caption,
+  th,
+  td {
+    padding: 10px;
+  }
+  td {
+    display: block;
+    padding: 0.5rem 1rem;
+  }
+  td:first-child {
+    padding-top: 1rem;
+  }
+  td:last-child {
+    padding-bottom: 1rem;
+  }
+  th {
+    display: none;
+  }
+  td::before {
+    content: attr(data-cell) ": ";
+    font-weight: 700;
+    text-transform: capitalize;
+  }
+  #pl {
+    display: none;
+  }
+}
+.series-section {
+  top: 300px;
+}
+
+.scouts ul:is(:hover, :focus-within) img {
+  opacity: calc(0.1 + var(--active-lerp, 0) * 0.9);
+  filter: grayscale(calc(1 - var(--active-lerp, 0))) blur(calc((1 - var(--active-lerp, 0)) * 1px));
+  transition: opacity 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94), filter 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  will-change: opacity, filter;
+}
+
+.scouts li {
+  flex: calc(0.1 + var(--active-lerp, 0) * 1);
+  transition: flex 0.7s cubic-bezier(0.25, 0.8, 0.25, 1), transform 1.5s ease-in-out;
+  will-change: flex, transform;
+}
+
+.scouts li:is(:hover, :focus-within) {
+  --active-lerp: var(--lerp-0);
+  z-index: 7;
+  transform: scale(0.9);
+}
+
+.scouts li:has(+ li:is(:hover, :focus-within)),
+.scouts li:is(:hover, :focus-within) + li {
+  --active-lerp: var(--lerp-1);
+  z-index: 6;
+}
+
+.scouts li:has(+ li + li:is(:hover, :focus-within)),
+.scouts li:is(:hover, :focus-within) + li + li {
+  --active-lerp: var(--lerp-2);
+  z-index: 5;
+}
+
+.scouts li:has(+ li + li + li:is(:hover, :focus-within)),
+.scouts li:is(:hover, :focus-within) + li + li + li {
+  --active-lerp: var(--lerp-3);
+  z-index: 4;
+}
+
+.scouts li:has(+ li + li + li + li:is(:hover, :focus-within)),
+.scouts li:is(:hover, :focus-within) + li + li + li + li {
+  --active-lerp: var(--lerp-4);
+  z-index: 3;
+}
+
+.scouts li:has(+ li + li + li + li + li:is(:hover, :focus-within)),
+.scouts li:is(:hover, :focus-within) + li + li + li + li + li {
+  --active-lerp: var(--lerp-5);
+  z-index: 2;
+}
+
+.scouts li:has(+ li + li + li + li + li + li:is(:hover, :focus-within)),
+.scouts li:is(:hover, :focus-within) + li + li + li + li + li + li {
+  --active-lerp: var(--lerp-6);
+  z-index: 1;
+}
+
+:root {
+  --lerp-0: 1;
+  --lerp-1: 0.5787037;
+  --lerp-2: 0.2962963;
+  --lerp-3: 0.125;
+  --lerp-4: 0.037037;
+  --lerp-5: 0.0046296;
+  --lerp-6: 0;
+}/*# sourceMappingURL=sscouts.css.map */
